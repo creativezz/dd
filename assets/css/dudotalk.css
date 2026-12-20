@@ -80,7 +80,8 @@ p + .jump, p + .button { margin-top: 1.4rem; }
     linear-gradient(var(--gold) 0 0) 18px center / 3px 65% no-repeat,
     linear-gradient(90deg, var(--gold) 3px, transparent 3px 24px, var(--gold) 24px) center / 100% 35% no-repeat;
 }
-.intro h1 { font-size: clamp(3.5rem, 6.45vw, 5.8rem); line-height: 1; letter-spacing: -.055em; }
+.intro h1 { font-size: clamp(2rem, 4.75vw, 3.875rem); line-height: 1.08; letter-spacing: -.05em; }
+.intro .lead { text-wrap: balance; }
 em { color: var(--gold); font-style: normal; }
 .lead { font-size: clamp(1.1rem, 1.43vw, 1.25rem); line-height: 1.56; margin-top: 1.5rem; max-width: 45ch; }
 .actions { flex-wrap: wrap; gap: 1rem 1.75rem; margin-top: 1.8rem; }
@@ -130,6 +131,9 @@ small { display: block; color: #0b7463; font-size: .8em; }
 /* About, questions and support */
 .reading { max-width: 780px; }
 .reading h3, .contact h3, .faq section + section, .faq section + p { margin-top: 2.25rem; }
+.tint .reading :is(ol, ul) { margin: .8rem 0 1.2rem; padding-left: 1.4rem; }
+.tint .reading li + li { margin-top: .4rem; }
+.tint .reading li::marker { color: var(--accent); font-weight: 800; }
 .about-art { width: 87%; margin: auto; }
 .faq h2 { font-size: 1.65rem; margin-bottom: .75rem; }
 details { border-bottom: 1px solid var(--line); }
@@ -173,7 +177,7 @@ footer address { margin-bottom: .6rem; }
   .wrap { width: 90%; }
   .intro, .split, .steps { grid-template-columns: 1fr; }
   .intro { text-align: center; gap: 0; padding-block: 3rem 2rem; }
-  .intro h1 { font-size: clamp(3.1rem, 12.8vw, 4.5rem); }
+  .intro h1 { font-size: clamp(1.85rem, 9.3vw, 3.875rem); }
   .fine { text-wrap: balance; }
   .lead { margin-inline: auto; margin-top: 1.25rem; }
   .voice { width: min(95%, 390px); margin: 1rem auto 0; }
