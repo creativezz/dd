@@ -189,14 +189,17 @@ footer address { margin-bottom: .6rem; }
 .copyright { padding-block: 1.2rem; text-align: center; border-top: 1px solid #ffffff26; font-size: .875rem; }
 [hidden] { display: none !important; }
 
+@media (min-width: 961px) {
+  #navigation { flex: 1; justify-content: space-evenly; gap: .65rem; }
+}
 @media (min-width: 961px) and (max-width: 1200px) {
   .top { width: 94%; gap: .65rem; }
-  #navigation { gap: calc(4vw - 1.5rem); }
+  .top .brand { font-size: 1.55rem; }
   #navigation a, .download { font-size: .9375rem; }
   .download { padding-inline: .85rem; }
 }
 @media (min-width: 541px) and (max-width: 960px) {
-  #navigation { display: grid; grid-template-columns: repeat(4, 1fr); }
+  #navigation { display: grid; grid-template-columns: repeat(4, minmax(max-content, 1fr)); }
   #navigation a { justify-self: start; }
 }
 @media (max-width: 960px) {
