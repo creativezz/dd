@@ -5,55 +5,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Terms of Service for DudoTalk customers, including live calls, call credits, recharges, refunds and account closure.">
     <title>Terms of Service | DudoTalk Customer App</title>
-    <style>
-        :root { color-scheme: light; font: 100%/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
-                color: #293953; background: #f3f6fb; }
-        * { box-sizing: border-box; }
-        body { margin: 0; }
-        main { margin: 0 auto; max-width: 48rem; background: white; overflow-wrap: anywhere; }
-        header, article, footer { padding: 1.5rem clamp(1.125rem, 5vw, 2.75rem); }
-        header { background: #132647; color: #dce7fb; }
-        .brand { color: #ffce63; font-size: .875rem; font-weight: 800; letter-spacing: .08em; }
-        h1, h2, h3 { line-height: 1.25; color: #132647; }
-        h1 { color: white; margin: .35rem 0; font-size: clamp(1.8rem, 5vw, 2.4rem); }
-        h2 { margin: 1.875rem 0 .75rem; font-size: 1.4rem; scroll-margin-top: 1rem; }
-        h3 { font-size: 1.05rem; margin: 1rem 0 .35rem; }
-        p, ul { margin: 0 0 1rem; }
-        ul { padding-inline-start: 1.35rem; }
-        li + li { margin-top: .65rem; }
-        p:last-child { margin-bottom: 0; }
-        a { color: #084d91; text-underline-offset: .16em; }
-        a:focus-visible, summary:focus-visible { outline: 3px solid #1687b4; outline-offset: 3px; }
-        nav { margin-top: 1rem; }
-        nav a, .request { display: inline-block; padding: .65rem 1rem; font-weight: 700;
-                           background: #ffd16a; color: #132647; border-radius: .7rem; }
-        .request { background: #173967; color: white; }
-        .notice { padding: 1rem; background: #eff5ff; border-radius: .875rem; }
-        .notice h2 { margin-top: 0; }
-        address { font-style: normal; }
-        nav { display: flex; flex-wrap: wrap; gap: .6rem; }
-        nav a + a { background: #284267; color: white; }
-        .note { font-size: .9375rem; }
-        footer, details { border-top: 1px solid #dae1ee; }
-        details { padding-top: 1rem; margin-top: 1rem; }
-        summary { font-weight: 700; cursor: pointer; }
-        footer a { display: inline-block; padding: .5rem 0; margin-right: 1rem; }
-    </style>
+    <link rel="shortcut icon" href="assets/img/icondudo_new.png" type="image/x-icon">
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="assets/css/font-awesome.min.css" rel="stylesheet" />
+    <link href="assets/css/bootsnav.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet">
+    <link href="assets/css/responsive.css" rel="stylesheet" />
+    <link href="assets/css/customer-legal.css" rel="stylesheet">
 </head>
-<body>
-<main>
-    <header>
-        <div class="brand">DUDOTALK</div>
+<body class="blue">
+    <header id="home">
+        <nav class="navbar navbar-default navbar-fixed white no-background bootsnav">
+            <div class="container-full">
+                <div class="attr-nav">
+                    <ul>
+                        <li class="menu"><a
+                                href="https://play.google.com/store/apps/details?id=com.ziljtech.dudotalk"><i
+                                    class="fal fa-download"></i> Download Now</a></li>
+                    </ul>
+                </div>
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu" aria-controls="navbar-menu" aria-expanded="false" aria-label="Toggle site menu">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                    <a class="navbar-brand" href="index.html">
+                        <img src="assets/img/icondudo_new.png" class="logo logo-display" alt="DudoTalk home">
+                        <img src="assets/img/icondudo_new.png" class="logo logo-scrolled" alt="DudoTalk home">
+                    </a>
+                </div>
+                <div class="collapse navbar-collapse" id="navbar-menu">
+                    <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="aboutus.html">About Us</a></li>
+                        <li><a href="contactus.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="faq.html">FAQ's</a></li>
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div>
+        </nav>
+    </header>
+
+<main class="policy-page text-light shadow theme-hard">
+    <div class="container">
+        <div class="policy-copy">
         <h1>Terms of Service</h1>
         <div>Customer app · Effective <time datetime="2026-12-15">15 December 2026</time></div>
         <div class="note">Payment guidance updated <time datetime="2026-12-20">20 December 2026</time></div>
-        <nav aria-label="Key sections">
+        <nav class="policy-nav" aria-label="Key sections">
             <a href="#refunds">Refund &amp; Cancellation Policy</a>
             <a href="#call-credits">Calls and credits</a>
             <a href="#account-closure">Account closure</a>
             <a href="#contact">Support</a>
         </nav>
-    </header>
     <article>
     <p>ZILJ Tech Private Limited operates DudoTalk, published on Google Play under the developer name Dudo Talk. These terms govern your use of the DudoTalk customer app to find and call listeners, purchase call credits and manage your account.</p>
 
@@ -117,7 +122,17 @@
     Building No. XVI 236, Cherai Beach Road, Cherai<br>
     Ernakulam, Kerala 683514, India</address>
     </article>
-    <footer><a href="https://dudotalk.com/mobile-terms">View current customer terms online</a></footer>
+        </div>
+    </div>
 </main>
+    <footer class="policy-footer bg-dark text-light">
+        <div class="container">
+        <a href="https://dudotalk.com/mobile-terms">View current customer terms online</a>
+        </div>
+    </footer>
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/popper.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/bootsnav.js"></script>
 </body>
 </html>

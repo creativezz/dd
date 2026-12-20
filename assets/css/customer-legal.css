@@ -1,0 +1,68 @@
+/* Same .blue .shadow.theme-hard gradient, type and navigation as the public site. */
+.policy-page {
+    /* The site supplies the banner background; do not tint the gradient here. */
+    text-shadow: 0 1px 2px rgba(25, 16, 92, .45);
+    padding: 9.5rem 0 4rem;
+    color: white;
+    overflow-wrap: anywhere;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+.policy-page .policy-copy { max-width: 58rem; }
+.policy-page h1, .policy-page h2, .policy-page h3 {
+    font-weight: 700;
+    line-height: 1.25;
+    scroll-margin-top: 7.5rem;
+}
+.policy-page h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0 0 .8rem; }
+.policy-page h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); margin: 2rem 0 .8rem; }
+.policy-page h3 { font-size: 1.25rem; margin: 1.5rem 0 .5rem; }
+.policy-page p, .policy-page ul { font-size: inherit; line-height: inherit; margin: 0 0 1rem; }
+.policy-page ul { padding-inline-start: 1.25rem; }
+.policy-page li { list-style: disc; margin-bottom: .6rem; }
+.policy-page address { font-style: normal; }
+.policy-page a, .policy-footer a {
+    color: white;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+.policy-page a:hover, .policy-footer a:hover { text-decoration-thickness: 2px; }
+.policy-page :focus-visible, .policy-footer :focus-visible { outline: 2px solid white; outline-offset: 4px; }
+.policy-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; margin: 1.25rem 0 1.5rem; }
+.policy-nav a, .policy-footer a { display: inline-block; padding-block: .625rem; }
+.policy-nav a:first-child, .policy-page .request {
+    display: inline-block;
+    border-radius: 2rem;
+    background: white;
+    color: #232342;
+    text-shadow: none;
+    padding: .7rem 1.3rem;
+    line-height: 1.5;
+    text-decoration: none;
+}
+.policy-nav a:first-child:hover, .policy-page .request:hover { text-decoration: underline; }
+.policy-page .notice, .policy-page details {
+    margin: 2rem 0;
+    padding: 1.8rem 0 .8rem;
+    border-block: 1px solid rgba(255, 255, 255, .4);
+}
+.policy-page .notice h2 { margin-top: 0; }
+.policy-page summary { padding-bottom: .8rem; font-weight: 700; cursor: pointer; }
+.policy-footer .container { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; padding-block: 1.4rem; }
+/* Keep the fixed site menu on one row so it does not cover linked headings. */
+@media (min-width: 1024px) and (max-width: 1200px) {
+    #home nav.navbar .container-full { width: 96%; max-width: none; }
+    #home nav.navbar.bootsnav ul.nav > li > a { padding-inline: .5rem !important; }
+    #home .attr-nav > ul > li.menu > a { padding-inline: 1.125rem !important; }
+}
+@media (max-width: 1023px) {
+    .policy-page { padding: 7rem 0 2rem; }
+    .policy-page .container, .policy-footer .container { padding-inline: 1.25rem; }
+    .policy-nav { gap: .35rem 1rem; }
+}
+@media print {
+    #home, .policy-nav, .policy-footer, .policy-page::after { display: none; }
+    .policy-page { background: white; padding: 0; }
+    .policy-page, .policy-page * { color: black !important; }
+}
