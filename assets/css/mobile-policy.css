@@ -1,0 +1,29 @@
+/* Standalone customer documents share the site palette, without a fixed site menu. */
+.policy-page {
+    padding-block: clamp(1.5rem, 5vw, 3rem) 2rem;
+    min-height: 100vh;
+}
+.policy-page .policy-copy { max-width: 48rem; margin-inline: auto; }
+.policy-title { display: flex; gap: 1rem; align-items: center; }
+.policy-title img { flex: none; width: 3.125rem; height: auto; }
+.policy-title > div { min-width: 0; font-size: .9375rem; line-height: 1.5; }
+.policy-title time { display: inline-block; max-width: 100%; }
+.policy-title h1 { font-size: clamp(1.5rem, 6.5vw, 2.5rem); margin-bottom: .25rem; }
+.policy-page :is(h2, h3) { scroll-margin-top: 1rem; }
+.policy-nav { gap: .5rem 1.25rem; margin: 1.25rem 0 1rem; }
+.policy-nav a { min-height: 44px; text-align: center; }
+.policy-page .notice { margin-block: 1.25rem; padding-block: 1.25rem .5rem; }
+@media (max-width: 767px) {
+    .policy-title { gap: .8rem; }
+    .policy-title > div { font-size: .875rem; }
+    .policy-nav { justify-content: space-between; gap: .25rem .5rem; font-size: .9375rem; }
+    .policy-nav a:first-child { width: 100%; padding-inline: .75rem; font-size: 1rem; }
+}
+@media (max-width: 359px) {
+    .policy-page .container { padding-inline: 1rem; }
+    .policy-title img { width: 2.625rem; }
+    .policy-nav { font-size: .875rem; }
+}
+@media print {
+    .policy-page { min-height: 0; padding: 0; text-shadow: none; }
+}
