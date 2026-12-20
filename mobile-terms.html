@@ -5,84 +5,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Terms of Service for DudoTalk customers, including live calls, call credits, recharges, refunds and account closure.">
     <title>Terms of Service | DudoTalk Customer App</title>
-    <link rel="icon" href="/assets/img/icondudo_new.png" type="image/png">
     <style>
-        :root {
-            color-scheme: light;
-            background: #fff;
-            color: #17212a;
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            line-height: 1.65;
-        }
-
-        body {
-            margin: 0;
-        }
-
-        main {
-            box-sizing: border-box;
-            max-width: 46rem;
-            margin-inline: auto;
-            padding: clamp(1.5rem, 6vw, 4rem) clamp(1rem, 4vw, 2rem);
-            overflow-wrap: anywhere;
-        }
-
-        h1, h2 {
-            color: #12333d;
-            line-height: 1.25;
-        }
-
-        h1 {
-            margin: 0 0 1rem;
-            font-size: clamp(1.875rem, 5vw, 2.5rem);
-        }
-
-        h2 {
-            margin: 1.875rem 0 0.625rem;
-            font-size: clamp(1.25rem, 3vw, 1.5rem);
-        }
-
-        p, ul {
-            margin: 0 0 1rem;
-        }
-
-        nav ul {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.4rem 1rem;
-            padding: 0;
-            list-style: none;
-        }
-
-        a {
-            color: #075b65;
-            text-underline-offset: 0.15em;
-        }
-
-        a:focus-visible {
-            outline: 2px solid #075b65;
-            outline-offset: 3px;
-        }
-
-        address {
-            font-style: normal;
-        }
+        :root { color-scheme: light; font: 100%/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+                color: #293953; background: #f3f6fb; }
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        main { margin: 0 auto; max-width: 48rem; background: white; overflow-wrap: anywhere; }
+        header, article, footer { padding: 1.5rem clamp(1.125rem, 5vw, 2.75rem); }
+        header { background: #132647; color: #dce7fb; }
+        .brand { color: #ffce63; font-size: .875rem; font-weight: 800; letter-spacing: .08em; }
+        h1, h2, h3 { line-height: 1.25; color: #132647; }
+        h1 { color: white; margin: .35rem 0; font-size: clamp(1.8rem, 5vw, 2.4rem); }
+        h2 { margin: 1.875rem 0 .75rem; font-size: 1.4rem; scroll-margin-top: 1rem; }
+        h3 { font-size: 1.05rem; margin: 1rem 0 .35rem; }
+        p, ul { margin: 0 0 1rem; }
+        ul { padding-inline-start: 1.35rem; }
+        li + li { margin-top: .65rem; }
+        p:last-child { margin-bottom: 0; }
+        a { color: #084d91; text-underline-offset: .16em; }
+        a:focus-visible, summary:focus-visible { outline: 3px solid #1687b4; outline-offset: 3px; }
+        nav { margin-top: 1rem; }
+        nav a, .request { display: inline-block; padding: .65rem 1rem; font-weight: 700;
+                           background: #ffd16a; color: #132647; border-radius: .7rem; }
+        .request { background: #173967; color: white; }
+        .notice { padding: 1rem; background: #eff5ff; border-radius: .875rem; }
+        .notice h2 { margin-top: 0; }
+        address { font-style: normal; }
+        nav { display: flex; flex-wrap: wrap; gap: .6rem; }
+        nav a + a { background: #284267; color: white; }
+        .note { font-size: .9375rem; }
+        footer, details { border-top: 1px solid #dae1ee; }
+        details { padding-top: 1rem; margin-top: 1rem; }
+        summary { font-weight: 700; cursor: pointer; }
+        footer a { display: inline-block; padding: .5rem 0; margin-right: 1rem; }
     </style>
 </head>
 <body>
 <main>
-    <h1>DudoTalk Customer App Terms of Service</h1>
-    <p>Effective <time datetime="2026-12-15">15 December 2026</time></p>
+    <header>
+        <div class="brand">DUDOTALK</div>
+        <h1>Terms of Service</h1>
+        <div>Customer app · Effective <time datetime="2026-12-15">15 December 2026</time></div>
+        <div class="note">Payment guidance updated <time datetime="2026-12-20">20 December 2026</time></div>
+        <nav aria-label="Key sections">
+            <a href="#refunds">Refund &amp; Cancellation Policy</a>
+            <a href="#call-credits">Calls and credits</a>
+            <a href="#account-closure">Account closure</a>
+            <a href="#contact">Support</a>
+        </nav>
+    </header>
+    <article>
     <p>ZILJ Tech Private Limited operates DudoTalk, published on Google Play under the developer name Dudo Talk. These terms govern your use of the DudoTalk customer app to find and call listeners, purchase call credits and manage your account.</p>
-    <nav aria-label="Key sections">
-        <ul>
-            <li><a href="#call-credits">Calls and credits</a></li>
-            <li><a href="#cancellation">Cancellation</a></li>
-            <li><a href="#refunds">Refunds</a></li>
-            <li><a href="#account-closure">Account closure</a></li>
-            <li><a href="#contact">Customer support</a></li>
-        </ul>
-    </nav>
 
     <h2 id="your-account">Your account</h2>
     <p>You must be at least 18 years old to use DudoTalk. Sign in with your own mobile number and keep your verification codes private. Use accurate account details and contact support if you lose access to your number or suspect that someone else is using your account.</p>
@@ -97,13 +70,28 @@
     <h2 id="recharges">Recharges and payment confirmation</h2>
     <p>Review the package, price, included credits and any offer conditions before authorizing a recharge. Payment providers such as Cashfree or PayU process checkout. We credit a recharge after its payment is verified. An order can remain pending while the payment provider confirms it. If money has been debited and the order is still pending, check Payment History or contact support before paying again.</p>
 
-    <h2 id="cancellation">Cancelling a call and service delivery</h2>
-    <p>You can cancel an outgoing call while it is ringing or hang up after it connects. Paid call charges are based on connected call time. If a cancelled or unanswered call appears in your history with a charge, contact support so we can check it.</p>
-    <p>Call credits are delivered to your DudoTalk account after payment verification. Listening services are delivered through live calls in the app. Both are delivered digitally, so there is no physical shipping or return of goods.</p>
+    <section aria-labelledby="refunds" class="notice refund-policy">
+        <h2 id="refunds">Refund &amp; Cancellation Policy</h2>
+        <p>For DudoTalk call credits and live calls. For help, email <a href="mailto:dudotalk@gmail.com?subject=DudoTalk%20payment%20help">dudotalk@gmail.com</a>. You can also use Menu → Contact Us in the app.</p>
 
-    <h2 id="refunds">Payment issues and refunds</h2>
-    <p>Contact support if you were charged twice, a verified recharge did not add credits, a charge looks wrong, or a service you paid for was not provided as agreed. You can also ask us to review a concern about the quality of a paid call. Include the registered mobile number and any relevant transaction reference, call date, amount and description of the issue. Keep passwords, card numbers, payment PINs and verification codes out of support messages.</p>
-    <p>We check the payment and call records and explain the outcome. Depending on what happened, the remedy may be a credit correction, a reversal or an eligible refund. We normally issue approved refunds to the original payment method. The payment provider or your bank determines when the refund appears. Your rights under applicable consumer law continue to apply.</p>
+        <h3 id="cancellation">Cancelling a call or recharge</h3>
+        <p><strong>Calls:</strong> These are live, not scheduled appointments. Cancel while the phone is ringing or hang up during a call. There is no advance cancellation window for an instant call. Charges for connected time are based on the displayed rate per minute. Report any charge for a cancelled or unanswered call.</p>
+        <p><strong>Recharges:</strong> You can leave checkout before authorizing payment. Closing the app or payment screen after authorization does not cancel a payment. If money was debited, check Payment History or contact support before paying again. For a completed purchase, contact us for a review, including questions about unused credits.</p>
+        <p><strong>Delivery and returns:</strong> After payment verification, credits go to your DudoTalk account. Calls are delivered in the app. Neither involves physical shipping or a product to return.</p>
+
+        <h3>When to request a refund</h3>
+        <p>Contact us if you were charged twice or incorrectly, a verified recharge did not add credits, the service failed or was not delivered as agreed, or you have a concern about call quality. For service-quality concerns, please contact us within 24 hours of the call. This does not limit your statutory rights.</p>
+        <p>Include your registered mobile number, transaction reference if available, amount, date and what went wrong. For a call issue, include the call time. Never send an OTP, password, card details or UPI PIN.</p>
+        <p>Our support team responds to refund emails within 24 hours. This is the first response, not a refund deadline. We check the payment and call records, ask for any missing details and explain the outcome. A case may result in a credit correction, reversal or eligible refund. Review time depends on the issue and verification required.</p>
+
+        <h3>When will the money arrive?</h3>
+        <p>We initiate approved refunds promptly to the original payment method. Bank processing time starts when the refund is initiated, not when you contact support.</p>
+        <ul>
+            <li><strong>Cashfree:</strong> Allow about 5–7 business days for an initiated refund. If a payment failed but you were debited, an automatic reversal typically takes 3–5 business days.</li>
+            <li><strong>PayU:</strong> Allow about 5–21 days for a refund, depending on your payment method. Some banks take longer. For an unsuccessful payment with a debit, PayU first checks the transaction with the bank and initiates a refund once the failure is confirmed.</li>
+        </ul>
+        <p>These are estimates. A pending payment is not yet a confirmed failure. If you are still waiting after the relevant estimate, email us with the transaction or refund reference so we can trace it. Your rights under applicable consumer law continue to apply.</p>
+    </section>
 
     <h2 id="rewards">Offers and referral rewards</h2>
     <p>Welcome credits, promotional credits and referral rewards are subject to the eligibility, use and validity conditions shown with the offer. Use offers fairly. We may withhold or reverse a reward obtained through duplicate accounts, self-referrals, fraud or a payment that was reversed.</p>
@@ -117,8 +105,8 @@
     <p>If you believe material in the app infringes your copyright, contact support and identify the material, where it appears and how we can contact you.</p>
 
     <h2 id="account-closure">Account closure and privacy</h2>
-    <p>Open <strong>Menu → Delete Account</strong> and confirm to request deletion. If you have an unresolved recharge, a payment dispute or a question about unused purchased credits, contact support. See <a href="/privacy#account-deletion">account deletion and data retention</a> for the 30-day timeline, exceptions and how to request deletion without the app.</p>
-    <p>Our <a href="/privacy">Customer Privacy Policy</a> explains how we handle account, call, payment and diagnostics data.</p>
+    <p>Open <strong>Menu → Delete Account</strong> and confirm to request deletion. If you have an unresolved recharge, a payment dispute or a question about unused purchased credits, contact support. See <a href="https://dudotalk.com/privacy#account-deletion">account deletion and data retention</a> for the 30-day timeline, exceptions and how to request deletion without the app.</p>
+    <p>Our <a href="https://dudotalk.com/privacy">Customer Privacy Policy</a> explains how we handle account, call, payment and diagnostics data.</p>
 
     <h2 id="legal-rights">Your legal rights and changes to these terms</h2>
     <p>Indian law governs these terms. You retain the rights and remedies available to you under applicable law, including consumer protection law. If a provision cannot be enforced, the remaining provisions continue to apply. We give at least 30 days' notice before a material update to these terms takes effect and publish the updated terms with their effective date.</p>
@@ -128,6 +116,8 @@
     <address>ZILJ Tech Private Limited<br>
     Building No. XVI 236, Cherai Beach Road, Cherai<br>
     Ernakulam, Kerala 683514, India</address>
+    </article>
+    <footer><a href="https://dudotalk.com/mobile-terms">View current customer terms online</a></footer>
 </main>
 </body>
 </html>
