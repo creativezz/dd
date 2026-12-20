@@ -61,7 +61,62 @@
     .policy-page .container, .policy-footer .container { padding-inline: 1.25rem; }
     .policy-nav { gap: .35rem 1rem; }
 }
+/* Website documents share a reading column. The app pages have no fixed menu. */
+.site-policy .policy-copy {
+    max-width: 50rem;
+    margin-inline: auto;
+    text-align: left;
+}
+.site-policy .policy-page { padding-block: 8rem 3rem; }
+.site-policy .policy-page h1 { font-size: clamp(1.85rem, 5vw, 2.75rem); }
+.site-policy .policy-page h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); }
+.site-policy .policy-page h3 { font-size: 1.2rem; }
+.site-policy .policy-page :is(h1, h2, h3) { text-wrap: balance; }
+.site-policy .policy-period { font-size: .9375rem; }
+.site-policy #disputes + p.policy-period > a {
+    display: block;
+    width: fit-content;
+    min-height: 44px;
+    padding-block: .625rem;
+}
+.site-policy .policy-period span { display: inline-block; margin-right: 1rem; }
+.site-policy .policy-page time { white-space: nowrap; }
+.site-policy .policy-nav { margin-block: 1rem 1.25rem; }
+.site-policy .policy-nav a { min-height: 44px; text-align: center; }
+.site-policy .policy-update {
+    margin-bottom: 1.5rem;
+    padding: .9rem 1rem;
+    background: rgba(28, 19, 94, .22);
+    border-left: 3px solid rgba(255, 255, 255, .8);
+    border-radius: 0 .65rem .65rem 0;
+    font-size: .9375rem;
+    line-height: 1.6;
+}
+.site-policy .policy-update p { margin: 0; }
+.site-policy .policy-update p + p { margin-top: .625rem; }
+.site-policy .app-reference { margin: 1rem 0; padding: 0; }
+.site-policy .app-reference summary { padding-block: .85rem; }
+.site-policy .app-reference[open] { padding-bottom: 1rem; }
+.site-policy .app-reference .policy-period { margin-bottom: 1rem; }
+.site-policy .app-reference .policy-period a { display: block; width: fit-content; margin-bottom: .5rem; }
+.site-policy .policy-page summary { cursor: pointer; }
+.site-policy .policy-footer .container { justify-content: center; }
+@media (max-width: 1023px) {
+    .site-policy .policy-page { padding-block: 7rem 2rem; }
+}
+@media (max-width: 767px) {
+    .site-policy .policy-period span { display: block; margin: 0; }
+    .site-policy .policy-nav { justify-content: space-between; gap: .25rem .5rem; font-size: .9375rem; margin-bottom: .75rem; }
+    .site-policy .policy-nav a:first-child { width: 100%; padding-inline: .6rem; font-size: 1rem; }
+}
+@media (max-width: 359px) {
+    .site-policy .policy-page .container { padding-inline: 1rem; }
+    .site-policy .policy-page h1 { font-size: 1.6875rem; }
+    .site-policy .policy-nav { font-size: .875rem; }
+}
 @media print {
+    .site-policy .policy-page { padding: 0; }
+    .site-policy .policy-update { background: none; border: none; padding: 0; }
     #home, .policy-nav, .policy-footer, .policy-page::after { display: none; }
     .policy-page { background: white; padding: 0; }
     .policy-page, .policy-page * { color: black !important; }
