@@ -108,9 +108,9 @@ em { color: var(--gold); font-style: normal; }
 .split { display: grid; grid-template-columns: 1fr 1.15fr; align-items: center; gap: clamp(2.5rem, 7vw, 7rem); }
 .prompts { display: grid; gap: 1rem; }
 blockquote { padding: 1.1rem 1.5rem; background: white; border-radius: 1.25rem 1.25rem 1.25rem .25rem; box-shadow: 0 5px 18px #2820700a; margin-right: 2rem; }
-blockquote:nth-child(2) { margin: 0 0 0 2rem; border-radius: 1.25rem 1.25rem .25rem 1.25rem; }
+blockquote:nth-child(even) { margin: 0 0 0 2rem; border-radius: 1.25rem 1.25rem .25rem 1.25rem; }
 blockquote b { display: block; color: var(--accent); font-size: .94rem; font-weight: 900; }
-blockquote:nth-child(2) b { color: #04786d; }
+blockquote:nth-child(even) b { color: #04786d; }
 blockquote:nth-child(3) b { color: #a65511; }
 
 /* The table, including tax and totals, fits a phone without scrolling sideways. */
